@@ -1,0 +1,104 @@
+[
+  {
+    "id": "T101",
+    "driver": "Driver A",
+    "equipment": "dry van",
+    "max_weight_lbs": 44000,
+    "drop": {
+      "load": "LS-5001",
+      "city": "Atlanta, GA",
+      "eta": "2026-12-16T14:00:00-06:00"
+    },
+    "hos": {
+      "driveLeft": 4,
+      "windowLeft": 5
+    },
+    "goal": {
+      "type": "home",
+      "city": "Dallas, TX",
+      "by": "2026-12-18T20:00:00-06:00"
+    }
+  },
+  {
+    "id": "T102",
+    "driver": "Driver B",
+    "equipment": "reefer",
+    "max_weight_lbs": 42000,
+    "drop": {
+      "load": "LS-5002",
+      "city": "Memphis, TN",
+      "eta": "2026-12-16T08:00:00-06:00"
+    },
+    "hos": {
+      "driveLeft": 11,
+      "windowLeft": 14
+    },
+    "goal": {
+      "type": "next pickup",
+      "city": "Houston, TX",
+      "by": "2026-12-17T20:00:00-06:00",
+      "load": "LS-5010"
+    }
+  },
+  {
+    "id": "T103",
+    "driver": "Driver C",
+    "equipment": "dry van",
+    "max_weight_lbs": 44000,
+    "drop": {
+      "load": "LS-5003",
+      "city": "Denver, CO",
+      "eta": "2026-12-16T10:00:00-06:00"
+    },
+    "hos": {
+      "driveLeft": 6,
+      "windowLeft": 8
+    },
+    "goal": {
+      "type": "home",
+      "city": "Dallas, TX",
+      "by": "2026-12-18T12:00:00-06:00"
+    }
+  },
+  {
+    "id": "T104",
+    "driver": "Driver D",
+    "equipment": "flatbed",
+    "max_weight_lbs": 46000,
+    "drop": {
+      "load": "LS-5004",
+      "city": "Nashville, TN",
+      "eta": "2026-12-16T16:00:00-06:00"
+    },
+    "hos": {
+      "driveLeft": 11,
+      "windowLeft": 14
+    },
+    "goal": {
+      "type": "home",
+      "city": "Dallas, TX",
+      "by": "2026-12-17T22:00:00-06:00"
+    }
+  },
+  {
+    "id": "T105",
+    "driver": "Driver E",
+    "equipment": "dry van",
+    "max_weight_lbs": 44000,
+    "drop": {
+      "load": "LS-5005",
+      "city": "Kansas City, MO",
+      "eta": "2026-12-16T09:00:00-06:00"
+    },
+    "hos": {
+      "driveLeft": 9,
+      "windowLeft": 12
+    },
+    "goal": {
+      "type": "next pickup",
+      "city": "Oklahoma City, OK",
+      "by": "2026-12-17T14:00:00-06:00",
+      "load": "LS-5011"
+    }
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "LS-6101",
+    "source": "our book",
+    "origin": "Birmingham, AL",
+    "destination": "Dallas, TX",
+    "equipment": "dry van",
+    "weight_lbs": 38000,
+    "rate": 2150,
+    "pickup": {
+      "earliest": "2026-12-17T06:00:00-06:00",
+      "latest": "2026-12-17T10:00:00-06:00"
+    },
+    "delivery": {
+      "earliest": "2026-12-17T20:00:00-06:00",
+      "latest": "2026-12-18T14:00:00-06:00"
+    }
+  },
+  {
+    "id": "LS-6102",
+    "source": "our book",
+    "origin": "Memphis, TN",
+    "destination": "Houston, TX",
+    "equipment": "reefer",
+    "weight_lbs": 40000,
+    "rate": 2400,
+    "pickup": {
+      "earliest": "2026-12-16T11:00:00-06:00",
+      "latest": "2026-12-16T15:00:00-06:00"
+    },
+    "delivery": {
+      "earliest": "2026-12-17T06:00:00-06:00",
+      "latest": "2026-12-17T14:00:00-06:00"
+    }
+  },
+  {
+    "id": "LS-6103",
+    "source": "our book",
+    "origin": "Denver, CO",
+    "destination": "Amarillo, TX",
+    "equipment": "dry van",
+    "weight_lbs": 30000,
+    "rate": 1350,
+    "pickup": {
+      "earliest": "2026-12-16T13:00:00-06:00",
+      "latest": "2026-12-16T17:00:00-06:00"
+    },
+    "delivery": {
+      "earliest": "2026-12-17T06:00:00-06:00",
+      "latest": "2026-12-17T16:00:00-06:00"
+    }
+  },
+  {
+    "id": "LS-6104",
+    "source": "our book",
+    "origin": "Atlanta, GA",
+    "destination": "Jacksonville, FL",
+    "equipment": "dry van",
+    "weight_lbs": 25000,
+    "rate": 900,
+    "pickup": {
+      "earliest": "2026-12-16T16:00:00-06:00",
+      "latest": "2026-12-16T20:00:00-06:00"
+    },
+    "delivery": {
+      "earliest": "2026-12-17T06:00:00-06:00",
+      "latest": "2026-12-17T12:00:00-06:00"
+    }
+  },
+  {
+    "id": "LS-6105",
+    "source": "our book",
+    "origin": "Nashville, TN",
+    "destination": "Little Rock, AR",
+    "equipment": "flatbed",
+    "weight_lbs": 42000,
+    "rate": 1500,
+    "pickup": {
+      "earliest": "2026-12-17T07:00:00-06:00",
+      "latest": "2026-12-17T11:00:00-06:00"
+    },
+    "delivery": {
+      "earliest": "2026-12-17T16:00:00-06:00",
+      "latest": "2026-12-17T22:00:00-06:00"
+    }
+  },
+  {
+    "id": "LS-6106",
+    "source": "our book",
+    "origin": "Kansas City, MO",
+    "destination": "Wichita, KS",
+    "equipment": "dry van",
+    "weight_lbs": 36000,
+    "rate": 950,
+    "pickup": {
+      "earliest": "2026-12-16T12:00:00-06:00",
+      "latest": "2026-12-16T16:00:00-06:00"
+    },
+    "delivery": {
+      "earliest": "2026-12-16T18:00:00-06:00",
+      "latest": "2026-12-17T10:00:00-06:00"
+    }
+  }
+]

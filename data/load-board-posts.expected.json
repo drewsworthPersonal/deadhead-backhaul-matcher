@@ -1,0 +1,23 @@
+[
+  { "id": "BH-88213", "source": "load board", "origin": "Atlanta, GA", "destination": "Shreveport, LA", "equipment": "dry van", "weight_lbs": 41000, "rate": 1700,
+    "pickup": { "earliest": "2026-12-16T16:00:00-06:00", "latest": "2026-12-16T21:00:00-06:00" },
+    "delivery": { "earliest": "2026-12-16T16:00:00-06:00", "latest": "2026-12-17T18:00:00-06:00" } },
+  { "id": "BH-88240", "source": "load board", "origin": "Jackson, MS", "destination": "Baton Rouge, LA", "equipment": "reefer", "weight_lbs": 38000, "rate": 1100,
+    "pickup": { "earliest": "2026-12-16T15:00:00-06:00", "latest": "2026-12-16T19:00:00-06:00" },
+    "delivery": { "earliest": "2026-12-17T06:00:00-06:00", "latest": "2026-12-17T12:00:00-06:00" } },
+  { "id": "BH-88251", "source": "load board", "origin": "Chattanooga, TN", "destination": "Dallas, TX", "equipment": "flatbed", "weight_lbs": 45000, "rate": 2300,
+    "pickup": { "earliest": "2026-12-16T18:00:00-06:00", "latest": "2026-12-16T22:00:00-06:00" },
+    "delivery": { "earliest": "2026-12-18T08:00:00-06:00", "latest": "2026-12-18T14:00:00-06:00" } },
+  { "id": "BH-88262", "source": "load board", "origin": "Denver, CO", "destination": "Oklahoma City, OK", "equipment": "dry van", "weight_lbs": 28000, "rate": 1600,
+    "pickup": { "earliest": "2026-12-16T14:00:00-06:00", "latest": "2026-12-16T18:00:00-06:00" },
+    "delivery": { "earliest": "2026-12-16T14:00:00-06:00", "latest": "2026-12-17T20:00:00-06:00" } },
+  { "id": "BH-88270", "source": "load board", "origin": "Joplin, MO", "destination": "Oklahoma City, OK", "equipment": "dry van", "weight_lbs": 22000, "rate": 780,
+    "pickup": { "earliest": "2026-12-16T14:00:00-06:00", "latest": "2026-12-16T18:00:00-06:00" },
+    "delivery": { "earliest": "2026-12-16T21:00:00-06:00", "latest": "2026-12-17T06:00:00-06:00" } },
+  { "id": "BH-88275", "source": "load board", "origin": "Atlanta, GA", "destination": "Dallas, TX", "equipment": "reefer", "weight_lbs": 40000, "rate": 2600,
+    "pickup": { "earliest": "2026-12-16T15:00:00-06:00", "latest": "2026-12-16T19:00:00-06:00" },
+    "delivery": { "earliest": "2026-12-18T07:00:00-06:00", "latest": "2026-12-18T12:00:00-06:00" } },
+  { "id": "BH-88290", "source": "load board", "origin": "Wichita, KS", "destination": "Chicago, IL", "equipment": "dry van", "weight_lbs": 30000, "rate": 1450,
+    "pickup": { "earliest": "2026-12-16T13:00:00-06:00", "latest": "2026-12-16T17:00:00-06:00" },
+    "delivery": { "earliest": "2026-12-17T10:00:00-06:00", "latest": "2026-12-17T16:00:00-06:00" } }
+]

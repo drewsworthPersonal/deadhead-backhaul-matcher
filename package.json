@@ -1,0 +1,19 @@
+{
+  "name": "deadhead-backhaul-matcher",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Finds return loads for trucks heading home: on the way, on time, legal on hours of service",
+  "scripts": {
+    "demo": "node src/run.js --mock",
+    "start": "node src/run.js",
+    "check-extraction": "node src/check-extraction.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0"
+  }
+}
